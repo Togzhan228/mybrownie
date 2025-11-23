@@ -1,0 +1,236 @@
+.menu {
+    border: 1px solid rgb(235, 189, 137);
+    background-color: rgb(235, 189, 137);
+    padding: 20px 0;
+    width: 100%;
+    position: absolute;
+    top:0;
+    left:0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    text-align: left;
+    color:antiquewhite;
+    font-size: 20px
+
+
+
+}
+
+.text1 {
+    padding-left: 20px;
+
+}
+
+.content {
+    margin-top: 70px;
+    
+}
+
+.h1 {
+    font-size: 50px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    color:rgb(156, 114, 58)
+}
+
+.container {
+    display: flex;
+    position: relative;
+    margin-top: 30px;
+    margin-left: 33%
+
+}
+
+.container img {
+    width: 500px;
+    max-width: 90%;
+    height:auto;
+}
+
+h2 {
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    
+
+}
+
+.ingr {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.ingr img {
+    width:50px;
+    height:50px;
+    object-fit: contain;
+}
+
+ul {
+    margin: 0 auto;
+    width: fit-content;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    list-style-position: inside;
+}
+
+.ingredients {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 30px 0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    
+
+}
+
+.ingredients::before, 
+.ingredients::after {
+    content: "";
+    flex: 1;                  
+    border-top: 2px solid #c6c5c5;
+
+}
+
+.ingredients::before {
+    margin-right: 15px;
+}
+
+.ingredients::after {
+    margin-left: 15px;
+}
+
+.line { 
+    width: 100%;         
+    border: none;
+    border-top: 2px solid #c6c5c5;
+    margin: 20px auto;  
+
+}
+
+.recipe {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+
+
+}
+
+.text2 {
+    font-size: larger;
+    color: rgb(156, 114, 58)
+}
+
+.text3 {
+    color: red
+}
+
+button { 
+    background-color: rgb(156, 114, 58);
+    border-color: rgb(156, 114, 58);
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+    
+
+}
+
+
+a {
+    display: block;
+    width: 300px;
+    height: 50px;
+    padding: 30px;
+    justify-content: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: larger;
+    color: black
+
+}
+
+footer {
+    background-color: rgb(235, 189, 137);   
+    color:rgb(156, 114, 58);                
+    text-align: center;           
+    padding: 20px 0;              
+    margin-top: 40px;           
+    font-size: 16px;
+    width: 100%;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+
+@media (max-width:700px) {
+    .h1 {
+        font-size: 32px;
+        padding: 0 10px;
+    }
+
+    .container {
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .container img {
+        width: 300px;
+        height: auto;
+    }
+
+    .ingr {
+        margin-left: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    ul {
+        margin-left: 0;
+        padding: 0 20px;
+        font-size: 18px;
+    }
+
+    .ingredients {
+        font-size: 24px;
+        padding: 0 10px;
+    }
+
+    .recipe {
+        max-width: 90%;
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    button {
+        margin-left: 0;
+        display: block;
+        margin: 20px auto;
+    }
+
+    a {
+        padding: 0;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    footer {
+        font-size: 14px;
+        padding: 15px 0;
+    }
+}
+
+    
+
